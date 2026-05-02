@@ -1,20 +1,47 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🧠 Alibi App
 
-# Run and deploy your AI Studio app
+Alibi App is a cross-platform mobile application built with **React Native (Expo)** for both **iOS and Android**. It uses AI to generate natural, human-like explanations for everyday situations in a structured format.
 
-This contains everything you need to run your app locally.
+The app focuses on a **minimal, cozy, modern UI** and fast user experience, turning stressful or awkward situations into clear, believable responses.
 
-View your app in AI Studio: https://ai.studio/apps/dca180ad-e912-41cc-92f6-cf5edc2a5dd4
+---
 
-## Run Locally
+## 📱 Features
 
-**Prerequisites:**  Node.js
+- ✍️ AI-generated explanations for real-life situations  
+- 🧾 Structured output:
+  - Natural excuse paragraph  
+  - Step-by-step timeline  
+  - Suggested follow-up responses  
+- 🎛️ Tone control (casual, serious, funny, dramatic)  
+- 👥 Audience selection (friend, boss, teacher, parent, etc.)  
+- 💾 Vault system (save past explanations locally)  
+- ⚡ Fast generation using AI API  
+- 🎨 Clean, cozy, minimal UI design  
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🧠 How It Works
+
+1. User describes a situation  
+2. Selects tone + audience  
+3. AI generates:
+   - A natural explanation  
+   - A logical timeline  
+   - Possible follow-up answers  
+4. User can save or regenerate results  
+
+---
+
+## 🛠️ Tech Stack
+
+- React Native (Expo)
+- JavaScript / TypeScript
+- Google Gemini API (AI generation)
+- AsyncStorage (local data storage)
+- React Navigation
+- Custom UI components
+
+---
+
+## 📂 Project Structure
