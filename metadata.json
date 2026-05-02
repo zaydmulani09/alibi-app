@@ -1,0 +1,10 @@
+{
+  "name": "Alibi App",
+  "description": "A high-precision AI alibi generator and secure vault for managing personal explanations and justifications with bank-grade aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered narrative generation",
+    "Secure situation vault",
+    "Multi-tone response adjustment"
+  ]
+}

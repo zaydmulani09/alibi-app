@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #818cf8;
+  --color-brand-bg: #030712;
+  --color-brand-card: rgba(255, 255, 255, 0.05);
+  --color-brand-border: rgba(255, 255, 255, 0.12);
+  --color-brand-muted: #9ca3af;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-white font-sans antialiased;
+    background-image: 
+      radial-gradient(circle at 10% 20%, rgba(129, 140, 248, 0.15) 0%, transparent 40%), 
+      radial-gradient(circle at 90% 80%, rgba(192, 132, 252, 0.15) 0%, transparent 40%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+}
+
+.glass {
+  @apply bg-brand-card backdrop-blur-xl border border-brand-border;
+}
+
+.secure-glow {
+  box-shadow: 0 0 20px rgba(129, 140, 248, 0.2);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.3);
+  border-radius: 10px;
+}
